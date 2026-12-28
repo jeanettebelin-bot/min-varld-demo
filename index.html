@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Min Värld - Tidig testversion</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 40px;
+      background: #e6ecf0;
+      color: #1f2933;
+      font-family: Verdana, "Segoe UI", Tahoma, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #bdcad4;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .art {
+      display: block;
+      width: 100%;
+      height: 70px;
+      border-bottom: 1px solid #c7d6e2;
+    }
+    .art svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .inner {
+      padding: 24px 26px 30px;
+    }
+    h1, h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #16222c;
+      margin: 0 0 10px;
+    }
+    h1 { font-size: 27px; line-height: 1.2; }
+    h2 { font-size: 20px; margin-bottom: 6px; }
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: #edf6f1;
+      color: #1e4d39;
+      border: 1px solid #96c7ac;
+      padding: 2px 8px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+    .lead {
+      margin: 0 0 22px;
+      color: #364754;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .card {
+      border: 1px solid #c5d2dc;
+      border-radius: 4px;
+      background: #fafcfd;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card-sub {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #2b6a4f;
+      margin-bottom: 6px;
+    }
+    .card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: #3f4f5c;
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 1px solid #1e4d39;
+      background: #2b6a4f;
+      color: #ffffff;
+    }
+    .btn:hover { background: #22563f; }
+    .btn-alt {
+      background: #1d538a;
+      border-color: #153e68;
+    }
+    .btn-alt:hover { background: #16426e; }
+    .tips {
+      background: #f4f7f9;
+      border: 1px solid #cdd8e0;
+      border-radius: 4px;
+      padding: 14px 16px;
+      font-size: 13px;
+      color: #364754;
+    }
+    .tips ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    .tips li { margin-bottom: 4px; }
+    .foot {
+      border-top: 1px solid #d2dce3;
+      background: #f6f9fb;
+      padding: 12px 26px;
+      font-size: 12.5px;
+      color: #556573;
+    }
+    @media (max-width: 680px) {
+      .cards { grid-template-columns: 1fr; }
+      .inner { padding: 18px 16px 24px; }
+      .foot { padding: 12px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 960 76" width="960" height="76" preserveAspectRatio="xMidYMax slice">
+        <rect width="960" height="76" fill="#d8eaf5"/>
+        <circle cx="885" cy="22" r="14" fill="#f7d560"/>
+        <path d="M0 76 L0 54 Q180 28 380 48 T760 44 T960 52 L960 76 Z" fill="#9bc98d"/>
+        <path d="M0 76 L0 62 Q240 44 500 58 T960 56 L960 76 Z" fill="#7fb572"/>
+        <rect x="748" y="34" width="38" height="24" fill="#b83b32"/>
+        <polygon points="743,35 767,19 791,35" fill="#32414f"/>
+        <rect x="748" y="34" width="3" height="24" fill="#ffffff"/>
+        <rect x="783" y="34" width="3" height="24" fill="#ffffff"/>
+        <rect x="756" y="42" width="7" height="7" fill="#fef3c7"/>
+        <rect x="771" y="42" width="7" height="7" fill="#fef3c7"/>
+        <rect x="0" y="64" width="960" height="3" fill="#6b7a86"/>
+        <rect x="520" y="54" width="36" height="10" rx="2" fill="#2c6eb5"/>
+        <rect x="559" y="54" width="36" height="10" rx="2" fill="#2c6eb5"/>
+        <rect x="598" y="54" width="36" height="10" rx="2" fill="#2c6eb5"/>
+        <rect x="525" y="56" width="8" height="4" fill="#e6f4ff"/>
+        <rect x="539" y="56" width="8" height="4" fill="#e6f4ff"/>
+        <rect x="564" y="56" width="8" height="4" fill="#e6f4ff"/>
+        <rect x="578" y="56" width="8" height="4" fill="#e6f4ff"/>
+        <rect x="603" y="56" width="8" height="4" fill="#e6f4ff"/>
+        <rect x="617" y="56" width="8" height="4" fill="#e6f4ff"/>
+      </svg>
+    </div>
+
+    <div class="inner">
+      <div class="tag">Tidig testversion</div>
+      <h1>Min Värld</h1>
+      <p class="lead">
+        Hej! Vad roligt att du vill provspela. Det här är en tidig testversion av ett lugnt, personligt webbspel för barn (och för vuxna som gillar ordning och sortering!). Spelet körs direkt i webbläsaren utan reklam, tidspress, konton eller Game Over.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <div>
+            <h2>Veras Värld</h2>
+            <div class="card-sub">Lugna pasteller · Dämpat ljud vid start</div>
+            <p>
+              Alla 11 platser är öppna! Testa nya <strong>Sorteringsboden</strong> (facklåda och burkar på hyllor), <strong>Centrum</strong> (ställa bilar på kö, biltvätt, hiss och kassa), <strong>Tågstationen</strong>, <strong>Bondgården</strong>, <strong>Konserten</strong>, gömda djur i staden och <strong>Godnatt-läget</strong> (månen uppe till höger).
+            </p>
+          </div>
+          <a class="btn" href="veras-varld.html">Spela Veras Värld</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h2>Tures Spel</h2>
+            <div class="card-sub">Klara färger · Sport och fordon</div>
+            <p>
+              Samma spelmotor i en annan stil för att visa hur personligt det blir. Här finns <strong>Sorteringsboden</strong>, <strong>Curling</strong>, <strong>Fotboll</strong> (utan tidspress), <strong>Tågstationen</strong>, <strong>Centrum</strong>, <strong>Konsert</strong> och gömda fordon att samla.
+            </p>
+          </div>
+          <a class="btn btn-alt" href="tures-spel.html">Spela Tures Spel</a>
+        </div>
+      </div>
+
+      <div class="tips">
+        <strong>Snabba tips när du testar:</strong>
+        <ul>
+          <li>Funkar på mobil, iPad och dator (på dator kan du styra både med mus, piltangenter och WASD).</li>
+          <li>Sätt gärna på ljudet för svenska röster. Uppe i högra hörnet kan du växla mellan fullt ljud, dämpat ljud och helt tyst.</li>
+          <li>Klicka på månen uppe i hörnet för att testa godnatt-rutinen där tåget åker hem och husen släcks ett efter ett.</li>
+          <li>Skriv jättegärna i Facebook-tråden vad du eller ditt barn tyckte, vad som var roligast och om något kändes krångligt!</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      Min Värld · Skapat av Jeanette (tidig testversion, tanken framöver är att varje barn kan få en egen värld med eget namn och egna vänner).
+    </div>
+  </div>
+</body>
+</html>
